@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI Components</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #eef0f5;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+    }
+    .wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    /* ── STUDENT CARD ── */
+    .student-card {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      width: 240px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+      text-align: center;
+    }
+    .student-card .card-header {
+      background: #4a9fd4;
+      color: #fff;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 14px 16px;
+    }
+    .student-card .card-body {
+      padding: 1.5rem 1rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+    .student-card .avatar-wrap {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 3px solid #4a9fd4;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+    .student-card .avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .student-card .name {
+      font-size: 18px;
+      font-weight: 700;
+      color: #111;
+    }
+    .student-card .meta {
+      font-size: 13px;
+      color: #666;
+      line-height: 1.7;
+    }
+
+    /* ── LINKS PAGE ── */
+    .links-page {
+      background: #fff;
+      border-radius: 16px;
+      width: 280px;
+      padding: 2rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+    .links-page .lp-avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      border: 3px solid #cce8f8;
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+    .links-page .lp-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .links-page .lp-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: #111;
+      margin-bottom: 4px;
+    }
+    .links-page .lp-bio {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 1.25rem;
+    }
+    .links-page .link-list {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      list-style: none;
+    }
+    .links-page .link-list li a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 13px;
+      background: #d6f0f8;
+      border: 2px solid #b3e0f2;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #111;
+      text-decoration: none;
+      transition: background 0.15s;
+    }
+    .links-page .link-list li:first-child a {
+      background: #b3e0f2;
+      border-color: #4a9fd4;
+    }
+    .links-page .link-list li a:hover { background: #9fd4ec; }
+
+    /* ── BLOG POST CARD ── */
+    .blog-card {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      width: 260px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.10);
+    }
+    .blog-card .cover {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      display: block;
+    }
+    .blog-card .blog-body {
+      padding: 1rem 1.1rem 1.25rem;
+    }
+    .blog-card .blog-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #111;
+      line-height: 1.4;
+      margin-bottom: 8px;
+    }
+    .blog-card .blog-excerpt {
+      font-size: 13px;
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+    .blog-card .read-more {
+      font-size: 13px;
+      font-weight: 600;
+      color: #1a73e8;
+      text-decoration: none;
+    }
+    .blog-card .read-more:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+
+    <!-- 1. Student Card -->
+    <div class="student-card">
+      <div class="card-header">Web Project Workshop</div>
+      <div class="card-body">
+        <div class="avatar-wrap">
+          <img src="https://upload.wikimedia.org/wikipedia/en/b/bd/Doraemon_character.png" alt="Doraemon" />
+        </div>
+        <p class="name">Doraemon</p>
+        <p class="meta">
+          ID: SC-211209-03<br>
+          Web Development Student
+        </p>
+      </div>
+    </div>
+
+    <!-- 2. Links Page -->
+    <div class="links-page">
+      <div class="lp-avatar">
+        <img src="https://upload.wikimedia.org/wikipedia/en/b/bd/Doraemon_character.png" alt="Doraemon" />
+      </div>
+      <p class="lp-name">Doraemon</p>
+      <p class="lp-bio">Robot Cat &amp; Friend</p>
+      <ul class="link-list">
+        <li><a href="https://youtube.com" target="_blank">🎥 YouTube</a></li>
+        <li><a href="https://github.com" target="_blank">🖥️ GitHub</a></li>
+        <li><a href="https://instagram.com" target="_blank">📸 Instagram</a></li>
+        <li><a href="https://linkedin.com" target="_blank">💼 LinkedIn</a></li>
+        <li><a href="mailto:doraemon@example.com">📧 Email Me</a></li>
+      </ul>
+    </div>
+
+    <!-- 3. Blog Post Card -->
+    <div class="blog-card">
+      <img
+        class="cover"
+        src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600&q=80"
+        alt="Nature road" />
+      <div class="blog-body">
+        <p class="blog-title">Exploring the Beauty of Nature</p>
+        <p class="blog-excerpt">Discover how spending time in nature can boost your mental health and creativity.</p>
+        <a class="read-more" href="#">Read More →</a>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
